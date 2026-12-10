@@ -1,0 +1,9 @@
+LUMEN — DOCUMENTS FOURNIS (EXAMEN BLANC CODA B3)
+
+Ce starter ne contient AUCUN projet React préconstruit, aucun composant, aucune page, aucun code source de solution.
+
+Contenu : db.json (3 profils, 8 ateliers, 5 réservations), images/ (8 illustrations SVG).
+
+Vous devez créer vous-même votre application React/Vite en suivant les consignes du sujet.
+Placez db.json à la racine du nouveau projet et les SVG dans public/images/ après création de public/images/.
+Ne modifiez pas les identifiants des données fournies.

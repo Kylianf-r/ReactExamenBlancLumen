@@ -5,7 +5,7 @@ import AtelierPage from "./pages/AtelierPage.jsx";
 import ReservationPage from "./pages/ReservationPage.jsx";
 import Footer from "./components/layouts/Footer.jsx";
 import Header from "./components/layouts/Header.jsx";
-//import './App.css'
+import './styles/all.css'
 
 export default function App() {
   // const [count, setCount] = useState(0)

@@ -1,22 +1,34 @@
-import { useState } from 'react'
+import {useEffect, useState} from 'react'
 import { Routes, Route } from "react-router";
 import HomePage from "./pages/HomePage.jsx";
 import AtelierPage from "./pages/AtelierPage.jsx";
 import ReservationPage from "./pages/ReservationPage.jsx";
 import Footer from "./components/layouts/Footer.jsx";
 import Header from "./components/layouts/Header.jsx";
+import ProfilSelect from "./components/ProfilSelect.jsx";
 import './styles/all.css'
 
 export default function App() {
-  // const [count, setCount] = useState(0)
-
-  return (
+    const [profilActif, setProfilActif] = useState("visiteur");
+    const [profils, setProfils] = useState([]);
+    useEffect(() => {
+        fetch("http://localhost:3001/profils")
+            .then((res) => res.json())
+            .then((data) => setProfils(data));
+    }, []);
+    const profilSelectionne = profils.find((profil) => profil.id === profilActif);
+    return (
     <>
         <Header />
+        <ProfilSelect
+            profils={profils}
+            valeur={profilActif}
+            onChange={setProfilActif}
+        />
         <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/ateliers" element={<AtelierPage />} />
-          <Route path="/reservations" element={<ReservationPage />} />
+          <Route path="/" element={<HomePage profil={profilSelectionne} />} />
+          <Route path="/ateliers" element={<AtelierPage profil={profilSelectionne?.nom ?? "Visiteur"} />} />
+          <Route path="/reservations" element={<ReservationPage profil={profilSelectionne?.nom ?? "Visiteur"} />} />
         </Routes>
         <Footer />
 

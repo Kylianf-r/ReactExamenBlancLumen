@@ -1,6 +1,7 @@
 .topnav {
     background-color: #163D42;
     overflow: hidden;
+    border-radius: 7px;
 }
 
 /* Style the links inside the navigation bar */

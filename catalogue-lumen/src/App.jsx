@@ -28,7 +28,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage profil={profilSelectionne} />} />
           <Route path="/ateliers" element={<AtelierPage profil={profilSelectionne?.nom ?? "Visiteur"} />} />
-          <Route path="/reservations" element={<ReservationPage profil={profilSelectionne?.nom ?? "Visiteur"} />} />
+          <Route path="/reservations" element={<ReservationPage profilActif={profilActif} />} />
         </Routes>
         <Footer />
 

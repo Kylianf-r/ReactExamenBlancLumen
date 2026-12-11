@@ -1,5 +1,3 @@
-import {useEffect, useState} from "react";
-
 export default function ProfilSelect({ profils, valeur, onChange }) {
     return (
         <div>

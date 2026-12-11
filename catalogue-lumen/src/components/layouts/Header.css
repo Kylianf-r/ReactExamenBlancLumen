@@ -4,6 +4,10 @@
     border-radius: 7px;
 }
 
+.topnav a:focus-visible {
+    outline-offset: -3px
+}
+
 /* Style the links inside the navigation bar */
 .topnav a {
     float: left;

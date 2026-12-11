@@ -14,10 +14,9 @@ export default function AtelierPage({profil}) {
     }, []);
     return (
         <main className="atelier-page">
-            <h1>Profil</h1>
-            <p>Espace : {profil}</p>
             <section className="atelier">
                 <h1>Nos Ateliers</h1>
+                <p>Espace : {profil}</p>
                 <SearchBar search={search} setSearch={setSearch} />
                 <ListAtelierCard ateliers={ateliers} search={search} />
             </section>

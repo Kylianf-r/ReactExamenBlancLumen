@@ -4,7 +4,7 @@ export default function SearchBar({search , setSearch}) {
     return (
         <search className="nav-search-container">
             <form className="search-form" onSubmit={(event) => event.preventDefault()}>
-                <label htmlFor="nav-search"></label>
+                <label htmlFor="nav-search">Trouve ton atelier : </label>
                 <input
                     id="nav-search"
                     type="search"

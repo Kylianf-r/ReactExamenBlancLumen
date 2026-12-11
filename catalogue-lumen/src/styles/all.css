@@ -3,4 +3,13 @@ body {
     background-color: #F7F5EE;
 }
 
+:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
 
+.atelier-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+}
